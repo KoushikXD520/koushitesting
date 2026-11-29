@@ -1,0 +1,9 @@
+.git
+.env
+.env.*
+node_modules
+dist
+round-2
+data
+coverage
+*.log
